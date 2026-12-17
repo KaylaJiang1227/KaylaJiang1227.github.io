@@ -13,7 +13,7 @@ sections:
       text: |-
         Hi, I'm **Mingjun Jiang**, a Ph.D. student in **Environmental Engineering at Northwestern University**, with a focus on biotechnology, co-advised by Prof. Erica Hartmann and Prof. George Wells.
 
-        My research interests lie at the intersection of **microbiology, computational genomics, multi-omics analysis, microbial engineering, and AI for Biology (AI4Bio)**. I am particularly interested in integrating **bioinformatics and wet-lab experimentation with AI foundation models, including large language models and biological sequence models**, to better understand and engineer microbial systems.
+        My research interests lie at the intersection of **microbiology, computational genomics, multi-omics analysis, microbial engineering, and AI for Biology (AI4Bio)**. I am particularly interested in integrating **bioinformatics and wet-lab experimentation with AI foundation models** to better understand and engineer microbial systems.
 
         I am also enthusiastic about **AI for Science (AI4S)** and its potential to accelerate scientific discovery. I am always open to new ideas, interdisciplinary collaborations, and scientific discussions. Feel free to reach out!
 
