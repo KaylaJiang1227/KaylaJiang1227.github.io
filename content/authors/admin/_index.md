@@ -26,11 +26,9 @@ role: Master Student
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 
 interests:
-  - Human and Environmental Health
-  - Environmental Microbiology & biotechnology
-  - Wastewater-based epidemiology
-  - Microbial Genomic
-  - Data Sciences & AI4S
+  - Microbiology & Environmental biotechnology
+  - AI4S
+  - Synthetic biology
 
 education:
   - area: MS Environmental Engineering
