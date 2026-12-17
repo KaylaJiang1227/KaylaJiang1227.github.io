@@ -28,16 +28,7 @@ sections:
       background:
         css_class: "bg-gradient"
 
-  - block: collection
-    id: projects
-    content:
-      title: Projects
-      filters:
-        folders: ["project"]
-    design:
-      view: article-grid
-      columns: 2
-  
+
 
   - block: markdown
     id: about
