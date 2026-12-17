@@ -11,14 +11,15 @@ sections:
     content:
       username: admin
       text: |-
-    
-        Hi, I'm **Kayla Jiang**, a Master's student in **Environmental Engineering at Stanford University**.  
+        Hi, I'm **Mingjun Jiang**, a Ph.D. student in **Environmental Engineering at Northwestern University**, with a focus on biotechnology, co-advised by Prof. Erica Hartmann and Prof. George Wells.
 
-        My research focuses on Human and Enivronmental Health, Microbial Ecology, Microbiome, Bioengineering, and Environmental Epidemiology.    
-        I am passionate about integrating **quantitative, data-driven approaches** with **experimental research** to better understand environmental systems and microbiome to contribute to the development of **sustainable technologies** and understanding of **human health**.
-        ###Labs 🧬 [Hospital Infection Prevention and Control Team](https://infectionprevention.stanford.edu/) 🧫[Boehm Lab](https://web.stanford.edu/~aboehm/website.htm) 💧 [Davis Poop Group](https://davisgroup.stanford.edu/)
-        Check my work:[google scholar](https://scholar.google.com/citations?user=EsRcwbQAAAAJ&hl=en&oi=ao)
+        My research interests lie at the intersection of **microbiology, computational genomics, multi-omics analysis, microbial engineering, and AI for Biology (AI4Bio)**. I am particularly interested in integrating **bioinformatics, machine learning, and wet-lab experimentation** to better understand and engineer microbial systems.
 
+        I am also enthusiastic about **AI for Science (AI4S)** and its potential to accelerate scientific discovery. I am always open to new ideas, interdisciplinary collaborations, and scientific discussions. Feel free to reach out!
+
+        Prior to joining Northwestern, I earned my Master's degree in **Environmental Engineering from Stanford University** and my Bachelor's degree in **Biological Sciences from the University of Liverpool**.
+
+        Check my work: [Google Scholar](https://scholar.google.com/citations?user=EsRcwbQAAAAJ&hl=en&oi=ao)
 
     design:
       avatar:
