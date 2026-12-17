@@ -19,7 +19,7 @@ sections:
 
         Prior to joining Northwestern, I earned my Master's degree in **Environmental Engineering from Stanford University** and my Bachelor's degree in **Biological Sciences from the University of Liverpool**.
 
-        Check my work: [Google Scholar](https://scholar.google.com/citations?user=EsRcwbQAAAAJ&hl=en&oi=ao)
+        Check my work: [Google Scholar](https://scholar.google.com/citations?user=VNcFWB0AAAAJ&hl=en)
 
     design:
       avatar:
