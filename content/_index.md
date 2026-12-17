@@ -29,17 +29,6 @@ sections:
         css_class: "bg-gradient"
 
   - block: collection
-    id: publications
-    content:
-      title: Publications
-      filters:
-        folders: ["publication"]
-      count: 999 
-    design:
-      view: citation
-
-
-  - block: collection
     id: projects
     content:
       title: Projects
